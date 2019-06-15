@@ -7,7 +7,7 @@
 
 ## Publish changes on fronend
 
-In case any changes will be done in front-ens project, in addition to publishing changes on https://github.com/pplutap/JDP-1901-01_front you should synchronize changes with heroku. 
+In case any changes will be done in front-end project, in addition to publishing changes on https://github.com/pplutap/JDP-1901-01_front you should synchronize changes with heroku. Do that after your changes are merged to master on https://github.com/pplutap/JDP-1901-01_front
 
 ### 1st connection with heroku
 1. Install Heroku CLI, if you don't have one https://devcenter.heroku.com/articles/heroku-cli
