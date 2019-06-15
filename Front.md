@@ -13,7 +13,7 @@ In case any changes will be done in front-end project, in addition to publishing
 1. Install Heroku CLI, if you don't have one https://devcenter.heroku.com/articles/heroku-cli
 2. Open front-end project in your IDE
 3. In terminal connect to remote heroku git with front-end by typing: git remote add heroku https://git.heroku.com/glacial-reef-77706.git
-4. Check remote remote status by typing: git remote -v. If heroku remote is there you are successfully connected
+4. Check remote status by typing: git remote -v. If heroku remote is there you are successfully connected
 
 ### publishing changes on heroku
 Use:
@@ -24,4 +24,4 @@ Use:
 
 Whenever colaboration on heroku app will be needed 
 1. create account on heroku if you don't have one
-2. ask aawoznia26 to grant access to https://github.com/pplutap/JDP-1901-01_front
+2. ask aawoznia26 to grant access to https://glacial-reef-77706.herokuapp.com
