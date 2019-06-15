@@ -22,4 +22,6 @@ Use:
 3. git push heroku master - to push changes to heroku
 
 
-Whenever colaboration on heroku app will be needed ask aawoznia
+Whenever colaboration on heroku app will be needed 
+1. create account on heroku if you don't have one
+2. ask aawoznia26 to grant access to https://github.com/pplutap/JDP-1901-01_front
