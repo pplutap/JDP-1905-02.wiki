@@ -21,3 +21,5 @@ Use:
 2. git commit -m "your commit description" - to commit changes
 3. git push heroku master - to push changes to heroku
 
+
+Whenever colaboration on heroku app will be needed ask aawoznia
