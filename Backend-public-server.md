@@ -3,7 +3,7 @@
 
 * Backend Heroku github: https://git.heroku.com/immense-lowlands-62894.git
 
-* Backend server available on: https://git.heroku.com/immense-lowlands-62894.com
+* Backend server available on: https://heroku.com/immense-lowlands-62894.com
 
 ## Publish changes on fronend
 
